@@ -34,7 +34,7 @@
     <object class="Frame" expanded="true">
       <property name="aui_managed">0</property>
       <property name="aui_manager_style">wxAUI_MGR_DEFAULT</property>
-      <property name="bg"></property>
+      <property name="bg">255,141,141</property>
       <property name="center">wxBOTH</property>
       <property name="context_help"></property>
       <property name="context_menu">1</property>
@@ -50,7 +50,7 @@
       <property name="minimum_size">600,400</property>
       <property name="name">MyFrame1</property>
       <property name="pos"></property>
-      <property name="size">777,497</property>
+      <property name="size">819,631</property>
       <property name="style">wxDEFAULT_FRAME_STYLE</property>
       <property name="subclass">; forward_declare</property>
       <property name="title">GFK Lab 03</property>
@@ -62,7 +62,7 @@
       <property name="xrc_skip_sizer">1</property>
       <event name="OnClose">MainFormClose</event>
       <object class="wxBoxSizer" expanded="true">
-        <property name="minimum_size">-1,-1</property>
+        <property name="minimum_size">800,600</property>
         <property name="name">bSizer1</property>
         <property name="orient">wxHORIZONTAL</property>
         <property name="permission">none</property>
@@ -933,7 +933,7 @@
                 </object>
                 <object class="sizeritem" expanded="true">
                   <property name="border">5</property>
-                  <property name="flag">wxALIGN_CENTER</property>
+                  <property name="flag">wxALIGN_CENTER|wxLEFT</property>
                   <property name="proportion">0</property>
                   <object class="wxStaticText" expanded="true">
                     <property name="BottomDockable">1</property>
@@ -1489,7 +1489,7 @@
                 <property name="gripper">0</property>
                 <property name="hidden">0</property>
                 <property name="id">wxID_ANY</property>
-                <property name="label">Wartou015Bci na wykresie:</property>
+                <property name="label">Wartosci na wykresie:</property>
                 <property name="markup">0</property>
                 <property name="max_size"></property>
                 <property name="maximize_button">0</property>

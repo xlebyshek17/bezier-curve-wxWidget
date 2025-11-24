@@ -1,5 +1,5 @@
 ///////////////////////////////////////////////////////////////////////////
-// C++ code generated with wxFormBuilder (version Jan 29 2019)
+// C++ code generated with wxFormBuilder (version 4.2.1-0-g80c4cb6)
 // http://www.wxformbuilder.org/
 //
 // PLEASE DO *NOT* EDIT THIS FILE!
@@ -11,11 +11,13 @@
 
 MyFrame1::MyFrame1( wxWindow* parent, wxWindowID id, const wxString& title, const wxPoint& pos, const wxSize& size, long style ) : wxFrame( parent, id, title, pos, size, style )
 {
-	this->SetClientSize(wxSize(777, 497));
+	this->SetSizeHints( wxSize( 600,400 ), wxDefaultSize );
+	this->SetBackgroundColour( wxColour( 255, 141, 141 ) );
 
 	wxBoxSizer* bSizer1;
 	bSizer1 = new wxBoxSizer( wxHORIZONTAL );
 
+	bSizer1->SetMinSize( wxSize( 800,600 ) );
 	WxPanel = new wxPanel( this, wxID_ANY, wxDefaultPosition, wxDefaultSize, wxTAB_TRAVERSAL );
 	WxPanel->SetBackgroundColour( wxSystemSettings::GetColour( wxSYS_COLOUR_BTNHIGHLIGHT ) );
 
@@ -35,14 +37,14 @@ MyFrame1::MyFrame1( wxWindow* parent, wxWindowID id, const wxString& title, cons
 	m_staticText2->Wrap( -1 );
 	bSizer3->Add( m_staticText2, 0, wxALIGN_CENTER_VERTICAL|wxALL, 5 );
 
-	WxEdit_x0 = new wxTextCtrl( this, wxID_ANY, _("-1.0"), wxDefaultPosition, wxSize(50, -1), 0 );
+	WxEdit_x0 = new wxTextCtrl( this, wxID_ANY, _("-1.0"), wxDefaultPosition, wxSize( 50,-1 ), 0 );
 	bSizer3->Add( WxEdit_x0, 0, wxALL, 5 );
 
 	m_staticText3 = new wxStaticText( this, wxID_ANY, _("y0:"), wxDefaultPosition, wxDefaultSize, 0 );
 	m_staticText3->Wrap( -1 );
 	bSizer3->Add( m_staticText3, 0, wxALIGN_CENTER_VERTICAL|wxALL, 5 );
 
-	WxEdit_y0 = new wxTextCtrl( this, wxID_ANY, _("-2.0"), wxDefaultPosition, wxSize(50, -1), 0 );
+	WxEdit_y0 = new wxTextCtrl( this, wxID_ANY, _("-2.0"), wxDefaultPosition, wxSize( 50,-1 ), 0 );
 	bSizer3->Add( WxEdit_y0, 0, wxALL, 5 );
 
 
@@ -55,14 +57,14 @@ MyFrame1::MyFrame1( wxWindow* parent, wxWindowID id, const wxString& title, cons
 	m_staticText7->Wrap( -1 );
 	bSizer4->Add( m_staticText7, 0, wxALIGN_CENTER_VERTICAL|wxALL, 5 );
 
-	WxEdit_x1 = new wxTextCtrl( this, wxID_ANY, _("1.0"), wxDefaultPosition, wxSize(50,-1), 0 );
+	WxEdit_x1 = new wxTextCtrl( this, wxID_ANY, _("1.0"), wxDefaultPosition, wxSize( 50,-1 ), 0 );
 	bSizer4->Add( WxEdit_x1, 0, wxALL, 5 );
 
 	m_staticText8 = new wxStaticText( this, wxID_ANY, _("y1:"), wxDefaultPosition, wxDefaultSize, 0 );
 	m_staticText8->Wrap( -1 );
 	bSizer4->Add( m_staticText8, 0, wxALIGN_CENTER_VERTICAL|wxALL, 5 );
 
-	WxEdit_y1 = new wxTextCtrl( this, wxID_ANY, _("2.0"), wxDefaultPosition, wxSize(50,-1), 0 );
+	WxEdit_y1 = new wxTextCtrl( this, wxID_ANY, _("2.0"), wxDefaultPosition, wxSize( 50,-1 ), 0 );
 	bSizer4->Add( WxEdit_y1, 0, wxALL, 5 );
 
 
@@ -84,9 +86,9 @@ MyFrame1::MyFrame1( wxWindow* parent, wxWindowID id, const wxString& title, cons
 
 	WxStaticText_alpha = new wxStaticText( this, wxID_ANY, _("0"), wxDefaultPosition, wxDefaultSize, 0 );
 	WxStaticText_alpha->Wrap( -1 );
-	WxStaticText_alpha->SetMinSize(wxSize(23,-1));
+	WxStaticText_alpha->SetMinSize( wxSize( 23,-1 ) );
 
-	bSizer5->Add( WxStaticText_alpha, 0, wxALIGN_CENTER, 5 );
+	bSizer5->Add( WxStaticText_alpha, 0, wxALIGN_CENTER|wxLEFT, 5 );
 
 
 	bSizer2->Add( bSizer5, 1, wxEXPAND, 5 );
@@ -109,20 +111,20 @@ MyFrame1::MyFrame1( wxWindow* parent, wxWindowID id, const wxString& title, cons
 	m_staticText91->Wrap( -1 );
 	bSizer6->Add( m_staticText91, 0, wxALIGN_CENTER_VERTICAL|wxALL, 5 );
 
-	WxEdit_dX = new wxTextCtrl( this, wxID_ANY, _("0.0"), wxDefaultPosition, wxSize(50,-1), 0 );
+	WxEdit_dX = new wxTextCtrl( this, wxID_ANY, _("0.0"), wxDefaultPosition, wxSize( 50,-1 ), 0 );
 	bSizer6->Add( WxEdit_dX, 0, wxALL, 5 );
 
 	m_staticText101 = new wxStaticText( this, wxID_ANY, _("dY"), wxDefaultPosition, wxDefaultSize, 0 );
 	m_staticText101->Wrap( -1 );
 	bSizer6->Add( m_staticText101, 0, wxALIGN_CENTER_VERTICAL|wxALL, 5 );
 
-	WxEdit_dY = new wxTextCtrl( this, wxID_ANY, _("0.0"), wxDefaultPosition, wxSize(50,-1), 0 );
+	WxEdit_dY = new wxTextCtrl( this, wxID_ANY, _("0.0"), wxDefaultPosition, wxSize( 50,-1 ), 0 );
 	bSizer6->Add( WxEdit_dY, 0, wxALL, 5 );
 
 
 	bSizer2->Add( bSizer6, 1, wxEXPAND, 5 );
 
-	m_staticText11 = new wxStaticText( this, wxID_ANY, _("Wartou015Bci na wykresie:"), wxDefaultPosition, wxDefaultSize, 0 );
+	m_staticText11 = new wxStaticText( this, wxID_ANY, _("Wartosci na wykresie:"), wxDefaultPosition, wxDefaultSize, 0 );
 	m_staticText11->Wrap( -1 );
 	bSizer2->Add( m_staticText11, 0, wxALIGN_CENTER|wxALL, 5 );
 
@@ -133,14 +135,14 @@ MyFrame1::MyFrame1( wxWindow* parent, wxWindowID id, const wxString& title, cons
 	m_staticText12->Wrap( -1 );
 	bSizer7->Add( m_staticText12, 0, wxALIGN_CENTER_VERTICAL|wxALL, 5 );
 
-	WxEdit_x_start = new wxTextCtrl( this, wxID_ANY, _("-1.0"), wxDefaultPosition, wxSize(50,-1), 0 );
+	WxEdit_x_start = new wxTextCtrl( this, wxID_ANY, _("-1.0"), wxDefaultPosition, wxSize( 50,-1 ), 0 );
 	bSizer7->Add( WxEdit_x_start, 0, wxALL, 5 );
 
 	m_staticText13 = new wxStaticText( this, wxID_ANY, _("x_stop"), wxDefaultPosition, wxDefaultSize, 0 );
 	m_staticText13->Wrap( -1 );
 	bSizer7->Add( m_staticText13, 0, wxALIGN_CENTER_VERTICAL|wxALL, 5 );
 
-	WxEdit_x_stop = new wxTextCtrl( this, wxID_ANY, _("2.0"), wxDefaultPosition, wxSize(50,-1), 0 );
+	WxEdit_x_stop = new wxTextCtrl( this, wxID_ANY, _("2.0"), wxDefaultPosition, wxSize( 50,-1 ), 0 );
 	bSizer7->Add( WxEdit_x_stop, 0, wxALL, 5 );
 
 
@@ -190,7 +192,7 @@ MyFrame1::MyFrame1( wxWindow* parent, wxWindowID id, const wxString& title, cons
 	bSizer2->Add( bSizer9, 1, wxALIGN_CENTER|wxALL, 5 );
 
 
-	bSizer1->Add( bSizer2 );
+	bSizer1->Add( bSizer2, 0, wxALIGN_RIGHT, 5 );
 
 
 	this->SetSizer( bSizer1 );

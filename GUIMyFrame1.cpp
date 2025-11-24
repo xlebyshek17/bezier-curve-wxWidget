@@ -6,27 +6,30 @@ GUIMyFrame1::GUIMyFrame1( wxWindow* parent )
 :
 MyFrame1( parent )
 {
+    this->SetMinSize(wxSize(800, 600));
+    this->SetSize(wxSize(800, 600));
  //https://r12a.github.io/apps/conversion/ -> JavaScript
- m_staticText1->SetLabel(_("Uk\u0142ad \u015Awiata"));
- m_staticText9->SetLabel(_("Obr\u00F3t"));
- m_staticText11->SetLabel(_("Warto\u015Bci na wykresie:"));
+ m_staticText1->SetLabel(_("Uklad Swiata"));
+ m_staticText9->SetLabel(_("Obrot"));
+ m_staticText11->SetLabel(_("Wartosci na wykresie:"));
  WxScrollBar_alpha->SetScrollbar(0, 1, 360, 1, true);
- WxRB_Middle->SetLabel(_("\u015Arodek ekranu"));
- WxRB_Center->SetLabel(_("\u015Arodek uk\u0142adu"));
- m_button1->SetLabel(_("Do uk\u0142adu \u015Bwiata"));
+ WxRB_Middle->SetLabel(_("Srodek ekranu"));
+ WxRB_Center->SetLabel(_("Srodek ukladu"));
+ m_button1->SetLabel(_("Do ukladu swiata"));
  cfg = std::make_shared<ConfigClass>(this);
  Ly_min->SetLabel(wxString::Format(wxT("%2.4lf"), ChartClass(cfg).Get_Y_min()));
  Ly_max->SetLabel(wxString::Format(wxT("%2.4lf"), ChartClass(cfg).Get_Y_max()));
+ this->Layout();
 }
 
 void GUIMyFrame1::MainFormClose( wxCloseEvent& event )
 {
- Destroy();
+Destroy();
 }
 
 void GUIMyFrame1::WxPanel_Repaint( wxUpdateUIEvent& event )
 {
- Repaint();
+Repaint();
 }
 
 void GUIMyFrame1::WxEdit_x0_Update( wxCommandEvent& event )
@@ -144,7 +147,7 @@ else wxBell();
 
 void GUIMyFrame1::WxChoice_Selected( wxCommandEvent& event )
 {
- cfg->Set_F_type(WxChoice->GetSelection());
+cfg->Set_F_type(WxChoice->GetSelection());
 }
 
 void GUIMyFrame1::m_button1_click( wxCommandEvent& event )

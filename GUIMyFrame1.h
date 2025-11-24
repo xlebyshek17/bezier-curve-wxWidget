@@ -49,6 +49,8 @@ class GUIMyFrame1 : public MyFrame1
   void UpdateControls();
   ~GUIMyFrame1();
   std::shared_ptr<ConfigClass> cfg;
+
+
 };
 
 #endif // __GUIMyFrame1__

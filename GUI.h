@@ -1,5 +1,5 @@
 ///////////////////////////////////////////////////////////////////////////
-// C++ code generated with wxFormBuilder (version Jan 29 2019)
+// C++ code generated with wxFormBuilder (version 4.2.1-0-g80c4cb6)
 // http://www.wxformbuilder.org/
 //
 // PLEASE DO *NOT* EDIT THIS FILE!
@@ -23,14 +23,13 @@
 #include <wx/scrolbar.h>
 #include <wx/radiobut.h>
 #include <wx/choice.h>
+#include <wx/button.h>
 #include <wx/bitmap.h>
 #include <wx/image.h>
 #include <wx/icon.h>
-#include <wx/button.h>
 #include <wx/frame.h>
 
 ///////////////////////////////////////////////////////////////////////////
-
 
 ///////////////////////////////////////////////////////////////////////////////
 /// Class MyFrame1
@@ -71,7 +70,7 @@ class MyFrame1 : public wxFrame
 		wxButton* m_button2;
 		wxButton* m_button3;
 
-		// Virtual event handlers, overide them in your derived class
+		// Virtual event handlers, override them in your derived class
 		virtual void MainFormClose( wxCloseEvent& event ) { event.Skip(); }
 		virtual void WxPanel_Repaint( wxUpdateUIEvent& event ) { event.Skip(); }
 		virtual void WxEdit_x0_Update( wxCommandEvent& event ) { event.Skip(); }
@@ -97,7 +96,7 @@ class MyFrame1 : public wxFrame
 		wxStaticText* WxStaticText_alpha;
 		wxStaticText* m_staticText11;
 
-		MyFrame1( wxWindow* parent, wxWindowID id = wxID_ANY, const wxString& title = _("Lab 05"), const wxPoint& pos = wxDefaultPosition, const wxSize& size = wxSize(777, 497), long style = wxDEFAULT_FRAME_STYLE | wxTAB_TRAVERSAL);
+		MyFrame1( wxWindow* parent, wxWindowID id = wxID_ANY, const wxString& title = _("GFK Lab 03"), const wxPoint& pos = wxDefaultPosition, const wxSize& size = wxSize( 819,631 ), long style = wxDEFAULT_FRAME_STYLE|wxTAB_TRAVERSAL );
 
 		~MyFrame1();
 
