@@ -1,0 +1,3 @@
+/home/kridtina/Рабочий стол/biblioteki_graficzne/lab05/build/CMakeFiles/lab05.dir
+/home/kridtina/Рабочий стол/biblioteki_graficzne/lab05/build/CMakeFiles/edit_cache.dir
+/home/kridtina/Рабочий стол/biblioteki_graficzne/lab05/build/CMakeFiles/rebuild_cache.dir
